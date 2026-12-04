@@ -8,17 +8,17 @@
     outline-offset: 5px;
 }
 
+/* TODO: Integrate into Core-CMS */
+/* to make line-height of news feed match body */
+:is(.blog-latest-entries,.blog-featured-posts) .blog-lead {
+    line-height: unset;
+}
+
 /* TODO: Delete this after deploy of Core-CMS v4.40.0 */
 .blog-visual {
     &:has(.cms-placeholder:first-child:empty) {
         display: none;
     }
-}
-
-/* TODO: Integrate into Core-CMS */
-/* to make line-height of news feed match body */
-:is(.blog-latest-entries,.blog-featured-posts) .blog-lead {
-    line-height: unset;
 }
 
 /* TODO: Integrate into Core-CMS */
