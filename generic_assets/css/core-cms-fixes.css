@@ -21,6 +21,12 @@
     }
 }
 
+/* TODO: Integrate into Core-CMS */
+/* to hide a main image that has no size/content */
+article.post-detail .blog-visual:has(img:empty) {
+    display: none;
+}
+
 /* TODO: Delete this after deploy of Core-CMS v4.40.0 */
 @import url("https://cdn.jsdelivr.net/gh/TACC/Core-Styles@v2.57.0-rc1/dist/bootstrap4/content/typography-headings/typography-headings--cms.css");
 
