@@ -1,0 +1,14 @@
+/* ECEP Branding */
+:root {
+  --nairr-purple: #4D008C;
+  --nairr-green: #8FC01C;
+  --nairr-blue: #0177A9;
+  --nairr-red: #C5103D;
+  --nairr-gray: #888C8D;
+}
+
+.nairr-purple { color: var(--nairr-purple); }
+.nairr-green { color: var(--nairr-green); }
+.nairr-blue { color: var(--nairr-blue); }
+.nairr-red { color: var(--nairr-red); }
+.nairr-gray { color: var(--nairr-gray); }
