@@ -1,9 +1,5 @@
 {% load sekizai_tags %}
 {% addtoblock "css" %}
-{% with CDN_URL="https://cdn.jsdelivr.net/gh/TACC/Core-CMS-Custom@v1" %}
-<link href="{{CDN_URL}}/nairr_assets/css/colors--accent-auto.css" rel="stylesheet" />
-{% endwith %}
-
 <style id="nairr-branding-utilities">
   /* NAIRR Branding */
   :root {
@@ -14,10 +10,16 @@
     --nairr-gray: #888C8D;
   }
 
-  .nairr-purple { color: var(--nairr-purple); }
-  .nairr-green { color: var(--nairr-green); }
-  .nairr-blue { color: var(--nairr-blue); }
-  .nairr-red { color: var(--nairr-red); }
-  .nairr-gray { color: var(--nairr-gray); }
+  /* NOTE: For the Web Designer to uncomment, use, extend, and change at will */
+  /* .nairr-purple { color: var(--nairr-purple); } */
+  /* .nairr-green { color: var(--nairr-green); } */
+  /* .nairr-blue { color: var(--nairr-blue); } */
+  /* .nairr-red { color: var(--nairr-red); } */
+  /* .nairr-gray { color: var(--nairr-gray); } */
 </style>
+
+{# IMPORTANT: This changes TACC/Core-Styles (`--tc-`) main colors to use NAIRR branding colors #}
+{% with CDN_URL="https://cdn.jsdelivr.net/gh/TACC/Core-CMS-Custom@v1" %}
+<link href="{{CDN_URL}}/nairr_assets/css/colors--accent-auto.css" rel="stylesheet" />
+{% endwith %}
 {% endaddtoblock %}
