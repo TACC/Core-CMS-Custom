@@ -19,7 +19,14 @@
 </style>
 
 {# IMPORTANT: This changes TACC/Core-Styles (`--tc-`) main colors to use NAIRR branding colors #}
-{% with CDN_URL="https://cdn.jsdelivr.net/gh/TACC/Core-CMS-Custom@v1" %}
-<link href="{{CDN_URL}}/nairr_assets/css/colors--accent-auto.css" rel="stylesheet" />
-{% endwith %}
+<style id="nairr-branding-core-styles-colors">
+  @import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@v2/dist/settings/color--cms.auto.css');
+
+  :root {
+    /* To automatically generate accent colors from NAIRR branding */
+    --tc-color-1: var(--nairr-purple); /* --global-color "accent" */
+    --tc-color-2: var(--nairr-green); /* --global-color "secondary" */
+    --tc-color-3: var(--nairr-green); /* --global-color "tertiary" */
+  }
+</style>
 {% endaddtoblock %}
