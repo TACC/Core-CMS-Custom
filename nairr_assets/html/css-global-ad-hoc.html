@@ -1,11 +1,7 @@
 {% load sekizai_tags %}
 {% addtoblock "css" %}
-{% with CDN_URL="https://cdn.jsdelivr.net/gh/TACC/Core-CMS-Custom@v1" %}
 {# Many <link>s is faster than one <link> with many '@import's. #}
-<link href="{{CDN_URL}}/generic_assets/css/core-styles-fixes.css" rel="stylesheet" />
-<link href="{{CDN_URL}}/generic_assets/css/core-cms-fixes.css" rel="stylesheet" />
-
-<link href="{{CDN_URL}}/nairr_assets/css/blog-project-highlights.css" rel="stylesheet" />
-
-{% endwith %}
+<link href="https://cdn.jsdelivr.net/gh/TACC/Core-CMS-Custom@v1/generic_assets/css/core-styles-fixes.css" rel="stylesheet" />
+<link href="https://cdn.jsdelivr.net/gh/TACC/Core-CMS-Custom@v1/generic_assets/css/core-cms-fixes.css" rel="stylesheet" />
+<link href="https://cdn.jsdelivr.net/gh/TACC/Core-CMS-Custom@v1/nairr_assets/css/blog-project-highlights.css" rel="stylesheet" />
 {% endaddtoblock %}
