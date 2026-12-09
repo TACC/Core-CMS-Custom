@@ -1,6 +1,7 @@
 {% load sekizai_tags %}
 {% addtoblock "css" %}
 <style id="css-global-branding-utilities">
+  /* NOTE: Replace these ECEP-sourced color values and names with NAIRR ones */
   :root {
     --nairr-purple: #4D008C;
     --nairr-green: #8FC01C;
@@ -17,7 +18,8 @@
   /* .nairr-gray { color: var(--nairr-gray); } */
 </style>
 
-{# WARNING: This changes TACC/Core-Styles (`--tc-`) main colors to use NAIRR branding colors #}
+{# TODO: Uncomment ONLY after deciding NAIR colors and mapping them to TACC's #}
+{% comment %}
 <style id="css-global-branding-automation">
   @import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@v2/dist/settings/color--cms.auto.css');
   :root {
@@ -27,4 +29,5 @@
     --tc-color-3: var(--nairr-green); /* --global-color "tertiary" */
   }
 </style>
+{% endcomment %}
 {% endaddtoblock %}
