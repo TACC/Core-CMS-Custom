@@ -1,0 +1,33 @@
+{% load sekizai_tags %}
+{% addtoblock "css" %}
+<style id="css-global-branding-utilities">
+  /* NOTE: Replace these ECEP-sourced color values and names with NAIRR ones */
+  :root {
+    --nairr-purple: #4D008C;
+    --nairr-green: #8FC01C;
+    --nairr-blue: #0177A9;
+    --nairr-red: #C5103D;
+    --nairr-gray: #888C8D;
+  }
+
+  /* NOTE: For the Web Designer to uncomment, use, extend, and change at will */
+  /* .nairr-purple { color: var(--nairr-purple); } */
+  /* .nairr-green { color: var(--nairr-green); } */
+  /* .nairr-blue { color: var(--nairr-blue); } */
+  /* .nairr-red { color: var(--nairr-red); } */
+  /* .nairr-gray { color: var(--nairr-gray); } */
+</style>
+
+{# TODO: Uncomment ONLY after deciding NAIR colors and mapping them to TACC's #}
+{% comment %}
+<style id="css-global-branding-automation">
+  @import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@v2/dist/settings/color--cms.auto.css');
+  :root {
+    /* To automatically generate accent colors from NAIRR branding */
+    --tc-color-1: var(--nairr-purple); /* --global-color "accent" */
+    --tc-color-2: var(--nairr-green); /* --global-color "secondary" */
+    --tc-color-3: var(--nairr-green); /* --global-color "tertiary" */
+  }
+</style>
+{% endcomment %}
+{% endaddtoblock %}
