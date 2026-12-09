@@ -1,7 +1,6 @@
 {% load sekizai_tags %}
 {% addtoblock "css" %}
-<style id="nairr-branding-utilities">
-  /* NAIRR Branding */
+<style id="css-global-branding-utilities">
   :root {
     --nairr-purple: #4D008C;
     --nairr-green: #8FC01C;
@@ -18,10 +17,9 @@
   /* .nairr-gray { color: var(--nairr-gray); } */
 </style>
 
-{# IMPORTANT: This changes TACC/Core-Styles (`--tc-`) main colors to use NAIRR branding colors #}
-<style id="nairr-branding-core-styles-colors">
+{# WARNING: This changes TACC/Core-Styles (`--tc-`) main colors to use NAIRR branding colors #}
+<style id="css-global-branding-automation">
   @import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@v2/dist/settings/color--cms.auto.css');
-
   :root {
     /* To automatically generate accent colors from NAIRR branding */
     --tc-color-1: var(--nairr-purple); /* --global-color "accent" */
