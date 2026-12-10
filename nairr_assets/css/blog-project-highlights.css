@@ -2,6 +2,9 @@
 
 /* To hide dates */
 /* FAQ: Dates are not relevant to public */
+/* (public page) */
+html#page-project-highlights .app-blog .dates,
+/* (generated page) */
 html#page-nairr-projects-highlights .app-blog .dates {
     display: none;
 }
