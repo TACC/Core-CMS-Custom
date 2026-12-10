@@ -1,0 +1,5 @@
+#header-logo > img.portal-logo {
+    /* To match designer attributes on CMS Header Logo plugin instance */
+    height: 70px;
+    padding-block: 2px;
+}
