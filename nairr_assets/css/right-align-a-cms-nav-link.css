@@ -1,0 +1,17 @@
+/* To right-align a specific CMS nav link */
+.s-cms-nav {
+    width: 100%;
+}
+/* TODO: Replace dynamic ID with page reverse-id (needs TACC/Core-CMS#1308) */
+.s-cms-nav .nav-item:has([href*="submit-nairr.xras.org/login"]) {
+    margin-left: auto;
+    order: 1;
+}
+
+/* To undo Bootstrap right-align of CMS nav */
+/* TODO: After settings.PORTAL_HAS_LOGIN = True, delete this */
+@layer foundation {
+    .s-cms-nav.ml-auto {
+        margin-left: unset !important;
+    }
+}
