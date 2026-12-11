@@ -3,15 +3,35 @@
 <style id="css-global-branding-utilities">
   /* NOTE: Replace these ECEP-sourced color values and names with NAIRR ones */
   :root:not(#page-landing) {
-    --nairr-dark-blue: #02131C;
+    --nairr-dark-blue:   #02131C;
     --nairr-medium-blue: #245E80;
-    --nairr-light-blue: #137eaf;
-    --nairr-gold: #BDA951;
-    --nairr-off-white: #FFFEF9;
-    --nairr-white: #FDFDFA;
-    --nairr-gray: #F7F5EE;
-    --nairr-black: var(--nairr-dark-blue);
+    --nairr-light-blue:  #137eaf;
+    --nairr-gold:        #BDA951;
+    --nairr-off-white:   #FFFEF9;
+    --nairr-white:       #FDFDFA;
+    --nairr-gray:        #F7F5EE;
+    --nairr-black:         var(--nairr-dark-blue);
 
+    .nairr-dark-blue-text   { color: var(--nairr-dark-blue) !important; }
+    .nairr-medium-blue-text { color: var(--nairr-medium-blue) !important; }
+    .nairr-light-blue-text  { color: var(--nairr-light-blue) !important; }
+    .nairr-gold-text        { color: var(--nairr-gold) !important; }
+    .nairr-off-white-text   { color: var(--nairr-off-white) !important; }
+    .nairr-white-text       { color: var(--nairr-white) !important; }
+    .nairr-gray-text        { color: var(--nairr-gray) !important; }
+    .nairr-black-text       { color: var(--nairr-black) !important; }
+
+    .nairr-dark-blue-bkgd   { background-color: var(--nairr-dark-blue) !important; }
+    .nairr-medium-blue-bkgd { background-color: var(--nairr-medium-blue) !important; }
+    .nairr-light-blue-bkgd  { background-color: var(--nairr-light-blue) !important; }
+    .nairr-gold-bkgd        { background-color: var(--nairr-gold) !important; }
+    .nairr-off-white-bkgd   { background-color: var(--nairr-off-white) !important; }
+    .nairr-white-bkgd       { background-color: var(--nairr-white) !important; }
+    .nairr-gray-bkgd        { background-color: var(--nairr-gray) !important; }
+    .nairr-black-bkgd       { background-color: var(--nairr-black) !important; }
+  }
+
+  html:not(#page-landing) {
     --header-bkgd-color: var(--nairr-dark-blue);
 
     .s-footer {
