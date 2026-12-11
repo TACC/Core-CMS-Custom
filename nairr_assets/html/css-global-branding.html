@@ -2,43 +2,45 @@
 {% addtoblock "css" %}
 <style id="css-global-branding-utilities">
   /* NOTE: Replace these ECEP-sourced color values and names with NAIRR ones */
-  :root {
+  :root:not(#page-landing) {
     --nairr-dark-blue: #02131C;
     --nairr-medium-blue: #245E80;
     --nairr-light-blue: #137eaf;
     --nairr-gold: #BDA951;
-    --nairr-pearl: #DBD1A6;
-    --nairr-vanilla: #FFFEF9;
+    --nairr-off-white: #FFFEF9;
+    --nairr-white: #FDFDFA;
+    --nairr-gray: #F7F5EE;
+    --nairr-black: var(--nairr-dark-blue);
 
     --header-bkgd-color: var(--nairr-dark-blue);
-  }
-  .s-footer {
-    background-color: var(--nairr-dark-blue);
-  }
 
-  :is(.c-card--plain,.card--plain,[class*=card--plain-]),
-  :is(.c-card--standard,.card--standard),
-  :is(.c-card--standard-1,.card--standard-1) {
-    background-color: var(--nairr-vanilla);
-  }
+    .s-footer {
+      background-color: var(--nairr-dark-blue);
+    }
 
-  body {
-    background-color: #FDFDFA;
-  }
-   .o-section--style-light {
-    --color--bkgd: #FDFDFA;
-  }
-  .o-section--style-muted {
-    --color--bkgd: #F7F5EE;
-  }
-  .o-section--style-dark {
-    --color--bkgd: var(--nairr-dark-blue);
+    :is(.c-card--plain,.card--plain,[class*=card--plain-]),
+    :is(.c-card--standard,.card--standard),
+    :is(.c-card--standard-1,.card--standard-1) {
+      background-color: var(--nairr-off-white);
+    }
+
+    body {
+      background-color: var(--nairr-white);
+    }
+    .o-section--style-light {
+      --color--bkgd: var(--nairr-white);
+    }
+    .o-section--style-muted {
+      --color--bkgd: var(--nairr-gray);
+    }
+    .o-section--style-dark {
+      --color--bkgd: var(--nairr-dark-blue);
+    }
   }
 </style>
-
 <style id="css-global-branding-automation">
   @import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@v2/dist/settings/color--cms.auto.css');
-  :root {
+  :root:not(#page-landing) {
     /* To automatically generate accent colors from NAIRR branding */
     --tc-color-1: var(--nairr-medium-blue); /* --global-color "accent" */
     --tc-color-2: var(--nairr-light-blue); /* --global-color "secondary" */
