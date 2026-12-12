@@ -1,17 +1,18 @@
 {% load sekizai_tags %}
 {% addtoblock "css" %}
 <style id="css-global-branding-utilities">
-  /* NOTE: Replace these ECEP-sourced color values and names with NAIRR ones */
   :root:not(#page-landing) {
+    /* Branding */
     --nairr-dark-blue:   #02131C;
     --nairr-medium-blue: #245E80;
     --nairr-light-blue:  #137eaf;
     --nairr-gold:        #BDA951;
     --nairr-off-white:   #FFFEF9;
     --nairr-white:       #FDFDFA;
-    --nairr-gray:        #F7F5EE;
-    --nairr-black:         var(--nairr-dark-blue);
+    --nairr-sand:        #F7F5EE;
 
+    /* Utility Classes */
+    /* 1. Text Colors */
     .nairr-dark-blue-text   { color: var(--nairr-dark-blue) !important; }
     .nairr-medium-blue-text { color: var(--nairr-medium-blue) !important; }
     .nairr-light-blue-text  { color: var(--nairr-light-blue) !important; }
@@ -20,7 +21,7 @@
     .nairr-white-text       { color: var(--nairr-white) !important; }
     .nairr-gray-text        { color: var(--nairr-gray) !important; }
     .nairr-black-text       { color: var(--nairr-black) !important; }
-
+    /* 2. Background Colors */
     .nairr-dark-blue-bkgd   { background-color: var(--nairr-dark-blue) !important; }
     .nairr-medium-blue-bkgd { background-color: var(--nairr-medium-blue) !important; }
     .nairr-light-blue-bkgd  { background-color: var(--nairr-light-blue) !important; }
@@ -32,30 +33,42 @@
   }
 
   html:not(#page-landing) {
-    --header-bkgd-color: var(--nairr-dark-blue);
+    /* Neutral Colors */
+    --global-color-primary--xx-light:   var(--nairr-white);
+    --global-color-primary--x-light:    var(--nairr-sand);
+    --global-color-primary--light:    #BCBDBA;
+    --global-color-primary--normal:   #9B9E9B;
+    --global-color-primary--dark:     #7A7E7D;
+    --global-color-primary--x-dark:   #5A5E5E;
+    --global-color-primary--xx-dark:    var(--nairr-dark-blue);
 
-    .s-footer {
-      background-color: var(--nairr-dark-blue);
-    }
+    /* Header & Footer */
+    --header-bkgd-color:          var(--nairr-dark-blue);
+    .s-footer { background-color: var(--nairr-dark-blue); }
 
+    /* Cards */
     :is(.c-card--plain,.card--plain,[class*=card--plain-]),
     :is(.c-card--standard,.card--standard),
     :is(.c-card--standard-1,.card--standard-1) {
       background-color: var(--nairr-off-white);
     }
 
+    /* Body & Sections */
     body {
       background-color: var(--nairr-white);
     }
+    /* FAQ: These are already styled via "Neutral Colors" */
+    /*
     .o-section--style-light {
       --color--bkgd: var(--nairr-white);
     }
     .o-section--style-muted {
-      --color--bkgd: var(--nairr-gray);
+      --color--bkgd: var(--nairr-muted);
     }
     .o-section--style-dark {
       --color--bkgd: var(--nairr-dark-blue);
     }
+    */
   }
 </style>
 <style id="css-global-branding-automation">
