@@ -1,33 +1,83 @@
 {% load sekizai_tags %}
 {% addtoblock "css" %}
 <style id="css-global-branding-utilities">
-  /* NOTE: Replace these ECEP-sourced color values and names with NAIRR ones */
-  :root {
-    --nairr-purple: #4D008C;
-    --nairr-green: #8FC01C;
-    --nairr-blue: #0177A9;
-    --nairr-red: #C5103D;
-    --nairr-gray: #888C8D;
+  :root:not(#page-landing) {
+    /* Branding */
+    --nairr-dark-blue:   #02131C;
+    --nairr-medium-blue: #245E80;
+    --nairr-light-blue:  #137eaf;
+    --nairr-gold:        #BDA951;
+    --nairr-off-white:   #FFFEF9;
+    --nairr-white:       #FDFDFA;
+    --nairr-sand:        #F7F5EE;
+
+    /* Utility Classes */
+    /* 1. Text Colors */
+    .nairr-dark-blue-text   { color: var(--nairr-dark-blue) !important; }
+    .nairr-medium-blue-text { color: var(--nairr-medium-blue) !important; }
+    .nairr-light-blue-text  { color: var(--nairr-light-blue) !important; }
+    .nairr-gold-text        { color: var(--nairr-gold) !important; }
+    .nairr-off-white-text   { color: var(--nairr-off-white) !important; }
+    .nairr-white-text       { color: var(--nairr-white) !important; }
+    .nairr-gray-text        { color: var(--nairr-gray) !important; }
+    .nairr-black-text       { color: var(--nairr-black) !important; }
+    /* 2. Background Colors */
+    .nairr-dark-blue-bkgd   { background-color: var(--nairr-dark-blue) !important; }
+    .nairr-medium-blue-bkgd { background-color: var(--nairr-medium-blue) !important; }
+    .nairr-light-blue-bkgd  { background-color: var(--nairr-light-blue) !important; }
+    .nairr-gold-bkgd        { background-color: var(--nairr-gold) !important; }
+    .nairr-off-white-bkgd   { background-color: var(--nairr-off-white) !important; }
+    .nairr-white-bkgd       { background-color: var(--nairr-white) !important; }
+    .nairr-gray-bkgd        { background-color: var(--nairr-gray) !important; }
+    .nairr-black-bkgd       { background-color: var(--nairr-black) !important; }
   }
 
-  /* NOTE: For the Web Designer to uncomment, use, extend, and change at will */
-  /* .nairr-purple { color: var(--nairr-purple); } */
-  /* .nairr-green { color: var(--nairr-green); } */
-  /* .nairr-blue { color: var(--nairr-blue); } */
-  /* .nairr-red { color: var(--nairr-red); } */
-  /* .nairr-gray { color: var(--nairr-gray); } */
-</style>
+  html:not(#page-landing) {
+    /* Neutral Colors */
+    --global-color-primary--xx-light:   var(--nairr-white);
+    --global-color-primary--x-light:    var(--nairr-sand);
+    --global-color-primary--light:    #BCBDBA;
+    --global-color-primary--normal:   #9B9E9B;
+    --global-color-primary--dark:     #7A7E7D;
+    --global-color-primary--x-dark:   #5A5E5E;
+    --global-color-primary--xx-dark:    var(--nairr-dark-blue);
 
-{# TODO: Uncomment ONLY after deciding NAIR colors and mapping them to TACC's #}
-{% comment %}
+    /* Header & Footer */
+    --header-bkgd-color:          var(--nairr-dark-blue);
+    .s-footer { background-color: var(--nairr-dark-blue); }
+
+    /* Cards */
+    :is(.c-card--plain,.card--plain,[class*=card--plain-]),
+    :is(.c-card--standard,.card--standard),
+    :is(.c-card--standard-1,.card--standard-1) {
+      background-color: var(--nairr-off-white);
+    }
+
+    /* Body & Sections */
+    body {
+      background-color: var(--nairr-white);
+    }
+    /* FAQ: These are already styled via "Neutral Colors" */
+    /*
+    .o-section--style-light {
+      --color--bkgd: var(--nairr-white);
+    }
+    .o-section--style-muted {
+      --color--bkgd: var(--nairr-muted);
+    }
+    .o-section--style-dark {
+      --color--bkgd: var(--nairr-dark-blue);
+    }
+    */
+  }
+</style>
 <style id="css-global-branding-automation">
   @import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@v2/dist/settings/color--cms.auto.css');
-  :root {
+  :root:not(#page-landing) {
     /* To automatically generate accent colors from NAIRR branding */
-    --tc-color-1: var(--nairr-purple); /* --global-color "accent" */
-    --tc-color-2: var(--nairr-green); /* --global-color "secondary" */
-    --tc-color-3: var(--nairr-green); /* --global-color "tertiary" */
+    --tc-color-1: var(--nairr-medium-blue); /* --global-color "accent" */
+    --tc-color-2: var(--nairr-light-blue); /* --global-color "secondary" */
+    --tc-color-3: var(--nairr-gold); /* --global-color "tertiary" */
   }
 </style>
-{% endcomment %}
 {% endaddtoblock %}
