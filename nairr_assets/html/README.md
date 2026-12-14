@@ -4,7 +4,7 @@ These are [version-controlled **manual** clones of HTML code maintained **direct
 
 ## for XRAS Widgets
 
-| Page | Snippet / Slug | Origin |
+| Page | Snippet | Origin |
 | - | - | :-: |
 | [opportunities/allocations](https://nairr.org/opportunities/allocations) | [nairr-resource-catalog-allocations](nairr-resource-catalog-allocations.html) | [resource_catalog_snippets.py](https://github.com/TACC/Core-CMS-Port/blob/main/cms/src/apps/cms_port/sites/nairr/resource_catalog_snippets.py) |
 | [opportunities/education-call](https://nairr.org/opportunities/education-call) | [nairr-resource-catalog-education-call](nairr-resource-catalog-education-call.html) | ↑ |
