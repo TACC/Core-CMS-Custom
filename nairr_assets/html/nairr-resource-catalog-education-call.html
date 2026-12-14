@@ -1,0 +1,11 @@
+{# SEE: https://github.com/access-ci-org/resource-catalog/blob/main/README.md #}
+<div id="resource_catalog_app">&nbsp;</div>
+<script type="module">
+	import {renderCatalog} from "https://esm.sh/@xras/resource-catalog";
+
+	renderCatalog({
+		api_url: "https://submit-nairr.xras.org/resources.json",
+		allowed_categories: ["AI Capabilities", "Resource Category", "Resource Type", "Resource Status"],
+		allowed_features: [{category: "NAIRR Pilot Opportunity", features: ["NAIRR Classroom"]}],
+	});
+</script>
