@@ -1,11 +1,12 @@
 /* To right-align a specific CMS nav link */
-.s-cms-nav {
+.s-cms-nav:not(#page-landing *) {
     width: 100%;
-}
-/* TODO: Replace dynamic ID with page reverse-id (needs TACC/Core-CMS#1308) */
-.s-cms-nav .nav-item:has( > [href*="submit-nairr.xras.org/login"]) {
-    margin-left: auto;
-    order: 1;
+
+    /* TODO: Replace dynamic ID with page reverse-id (needs TACC/Core-CMS#1308) */
+    & .nav-item:has(> [href*="submit-nairr.xras.org/login"]) {
+        margin-left: auto;
+        order: 1;
+    }
 }
 
 /* To undo Bootstrap right-align of CMS nav */
