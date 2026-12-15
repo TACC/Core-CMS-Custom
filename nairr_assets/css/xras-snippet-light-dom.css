@@ -16,6 +16,8 @@
 
   --bs-body-bg: var(--global-color-primary--xx-light);
   --bs-link-color: var(--nairr-light-blue);
+
+  --bs-border-radius: 0;
 }
 
 /* XRAS: NAIRR */
