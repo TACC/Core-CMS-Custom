@@ -9,8 +9,27 @@
 		allowed_features: [{category: "NAIRR Pilot Opportunity", features: ["NAIRR Pilot"]}],
 	});
 
-	const link = document.createElement("link");
-	link.rel = "stylesheet";
-	link.href = "https://cdn.jsdelivr.net/gh/TACC/Core-CMS-Custom@feat/xras-snippet-shadow-dom/nairr_assets/css/xras-snippet-shadow-dom.css";
-	document.getElementById("resource_catalog_app").shadowRoot.appendChild(link);
+	// To inject our own styles (to override their hard-coded property values)
+	// TODO: Use @xras/ui instead (data may change)
+	// SEE: https://github.com/TACC/Core-CMS-Custom/pull/661/
+	const host = document.getElementById("resource_catalog_app");
+	const root = host.shadowRoot;
+	const link = Object.assign(document.createElement("link"), {
+		rel: "stylesheet",
+		href: "https://cdn.jsdelivr.net/gh/TACC/Core-CMS-Custom@feat/xras-snippet-shadow-dom/nairr_assets/css/xras-snippet-shadow-dom.css",
+	});
+	const ensureOurLinkLoadsLast = () => root.appendChild(link);
+	const observer = new MutationObserver(() => {
+		const isTheirStylePresent = root.querySelector("style") !== null;
+		const isOurStyleLast = root.lastElementChild === link;
+		if (isTheirStylePresent && isOurStyleLast) {
+			observer.disconnect();
+			return;
+		}
+		if (!isOurStyleLast) {
+			ensureOurLinkLoadsLast();
+		}
+	});
+	observer.observe(root, { childList: true });
+	ensureOurLinkLoadsLast();
 </script>
