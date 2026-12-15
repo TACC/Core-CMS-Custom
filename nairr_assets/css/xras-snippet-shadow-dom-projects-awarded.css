@@ -8,3 +8,10 @@
 .accordion-button {
   font-size: var(--bs-body-font-size);
 }
+
+/* Widget hardcodes Bootstrap's `.bg-primary` utility on project-card headers;
+   no Core-Styles component patches that utility class, and Bootstrap's own
+   `.bg-primary` rule is `!important`, so this override must match it. */
+.card-header.bg-primary {
+  background-color: var(--global-color-accent--normal) !important;
+}
