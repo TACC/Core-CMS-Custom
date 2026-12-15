@@ -1,10 +1,8 @@
+/* XRAS: TACC */
 .xras-snippet {
   letter-spacing: .025rem;
   background-color: inherit; /* to avoid white snippets on muted sections */
-}
 
-:root,
-.xras-snippet {
   --bs-body-font-family: var(--global-font-family--sans);
   --bs-body-font-size: var(--global-font-size--medium);
   --bs-body-line-height: 1.6;
@@ -20,9 +18,22 @@
   --bs-link-color: var(--nairr-light-blue);
 }
 
-/* NAIRR */
+/* XRAS: NAIRR */
+.xras-snippet {
+  --nairr-white-rgb: 255, 254, 249;
+  --bs-body-bg-rgb: var(--nairr-white-rgb);
+
+  --bs-link-color-rgb: 19, 126, 175;
+  --bs-link-hover-color-rgb: 
+}
+
+/* NAIRR Branding */
+/* TODO: Move to css-global-branding.html */
 :root,
 .xras-snippet {
   --nairr-white-rgb: 255, 254, 249;
+  --bs-body-bg-rgb: var(--nairr-white-rgb);
+
   --bs-link-color-rgb: 19, 126, 175;
+  --bs-link-hover-color-rgb: 29, 51, 65;
 }
