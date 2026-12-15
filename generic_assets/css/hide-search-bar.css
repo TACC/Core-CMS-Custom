@@ -1,0 +1,4 @@
+/* To hide search on one page e.g. landing page */
+tacc-search-bar {
+    display: none;
+}

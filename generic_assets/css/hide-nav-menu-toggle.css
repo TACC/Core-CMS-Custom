@@ -1,3 +1,4 @@
+/* To hide nav menu toggle (for when a CMS has no nav items yet) */
 .s-header .navbar-toggler {
     display: none;
 }

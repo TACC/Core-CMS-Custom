@@ -1,3 +1,4 @@
+/* To hide CMS Nav on one page e.g. landing page */
 .s-cms-nav {
     visibility: hidden;
     width: 0;
