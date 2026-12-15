@@ -1,7 +1,7 @@
 import {overrideShadowStylesheet} from "../../generic_assets/js/override-shadow-dom.js";
 
 const NAIRR_XRAS_CDN =
-  "https://cdn.jsdelivr.net/gh/TACC/Core-CMS-Custom@feat/xras-snippet-shadow-dom/nairr_assets";
+  "https://cdn.jsdelivr.net/gh/TACC/Core-CMS-Custom@v1/nairr_assets";
 
 // To inject NAIRR override CSS into @xras/resource-catalog renderCatalog shadow roots.
 // TODO: @xras/ui `shadowTarget` extraStylesheets (data/API may change) — SEE PR #661
