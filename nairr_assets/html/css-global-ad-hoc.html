@@ -8,5 +8,21 @@
 <link href="{{CDN_URL}}/nairr_assets/css/blog-project-highlights.css" rel="stylesheet" />
 <link href="{{CDN_URL}}/nairr_assets/css/right-align-a-cms-nav-link.css" rel="stylesheet" />
 <link href="{{CDN_URL}}/nairr_assets/css/xras-snippet.css" rel="stylesheet" />
+
+{# TODO: Move to TACC/Core-CMS-Custom:/generic_assets or TACC/Core-CMS #}
+<style id="css-global-ad-hoc-styles">
+    /* To remove space above the first section on a page */
+    :is(/* the first element (not a container) following breadcrumbs */
+        #cms-breadcrumbs + *,
+        #cms-breadcrumbs ~ .container:first-of-type > *
+    ):is(/* a section */
+        .section,
+        .o-section
+    ):not(/* a styled section */
+        [class*=section--style]
+    ) {
+        margin-top: var(--global-space--under-breadcrumbs);
+    }
+</style>
 {% endwith %}
 {% endaddtoblock %}
