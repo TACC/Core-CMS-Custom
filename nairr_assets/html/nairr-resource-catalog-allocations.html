@@ -2,9 +2,7 @@
 <div id="resource_catalog_app" class="xras-snippet">&nbsp;</div>
 <script type="module">
 	import {renderCatalog} from "https://esm.sh/@xras/resource-catalog?exports=renderCatalog";
-	import {watchShadowOverrideStylesheet} from "https://cdn.jsdelivr.net/gh/TACC/Core-CMS-Custom@feat/xras-snippet-shadow-dom/nairr_assets/js/xras-shadow-override-stylesheet.js";
-
-	const XRAS_CDN = "https://cdn.jsdelivr.net/gh/TACC/Core-CMS-Custom@feat/xras-snippet-shadow-dom/nairr_assets";
+	import {overrideXrasShadowStylesheet} from "https://cdn.jsdelivr.net/gh/TACC/Core-CMS-Custom@feat/xras-snippet-shadow-dom/nairr_assets/js/xras-snippet-shadow-dom.js";
 
 	renderCatalog({
 		api_url: "https://submit-nairr.xras.org/resources.json",
@@ -13,11 +11,8 @@
 		disable_bootstrap: false,
 	});
 
-	// To inject our own styles (to override their hard-coded property values)
-	// TODO: Use @xras/ui instead (data may change)
-	// SEE: https://github.com/TACC/Core-CMS-Custom/pull/661/
-	watchShadowOverrideStylesheet(
+	overrideXrasShadowStylesheet(
 		document.getElementById("resource_catalog_app"),
-		`${XRAS_CDN}/css/xras-snippet-shadow-dom.css`,
+		"https://cdn.jsdelivr.net/gh/TACC/Core-CMS-Custom@feat/xras-snippet-shadow-dom/nairr_assets/css/xras-snippet-shadow-dom.css",
 	);
 </script>
