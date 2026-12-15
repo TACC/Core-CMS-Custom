@@ -3,6 +3,7 @@
 @import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@ai/xras-projects-browser-style-ba2a2a/dist/components/c-button.css');
 @import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@ai/xras-projects-browser-style-ba2a2a/dist/components/bootstrap.accordion.css');
 @import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@ai/xras-projects-browser-style-ba2a2a/dist/components/bootstrap.pagination--cms.css');
+@import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@ai/xras-projects-browser-style-ba2a2a/dist/components/bootstrap.form.css');
 
 /* XRAS: NAIRR */
 .accordion-button {
