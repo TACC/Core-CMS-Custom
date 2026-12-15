@@ -20,11 +20,10 @@
 
 /* XRAS: NAIRR */
 .xras-snippet {
-  --nairr-white-rgb: 255, 254, 249;
   --bs-body-bg-rgb: var(--nairr-white-rgb);
 
   --bs-link-color-rgb: 19, 126, 175;
-  --bs-link-hover-color-rgb: 
+  --bs-link-hover-color-rgb: 29, 51, 65;
 }
 
 /* NAIRR Branding */
@@ -32,8 +31,4 @@
 :root,
 .xras-snippet {
   --nairr-white-rgb: 255, 254, 249;
-  --bs-body-bg-rgb: var(--nairr-white-rgb);
-
-  --bs-link-color-rgb: 19, 126, 175;
-  --bs-link-hover-color-rgb: 29, 51, 65;
 }
