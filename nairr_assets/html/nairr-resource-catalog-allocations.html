@@ -1,15 +1,30 @@
-{# SEE: https://github.com/access-ci-org/resource-catalog/blob/main/README.md #}
+{# SEE: https://github.com/access-ci-org/xras-ui/blob/main/README.md #}
 <div id="resource_catalog_app" class="xras-snippet">&nbsp;</div>
 <script type="module">
-	import {renderCatalog} from "https://esm.sh/@xras/resource-catalog?exports=renderCatalog";
-	import {overrideXrasShadowStylesheet} from "https://cdn.jsdelivr.net/gh/TACC/Core-CMS-Custom@v1/nairr_assets/js/xras-snippet-shadow-dom.js";
+	import {resourceCatalog, shadowTarget} from "https://esm.sh/@xras/ui@0.45.1?exports=resourceCatalog,shadowTarget";
 
-	renderCatalog({
-		api_url: "https://submit-nairr.xras.org/resources.json",
-		allowed_categories: ["AI Capabilities", "Resource Category", "Resource Type", "Resource Status"],
-		allowed_features: [{category: "NAIRR Pilot Opportunity", features: ["NAIRR Pilot"]}],
-		disable_bootstrap: false,
+	const XRAS_UI = "https://cdn.jsdelivr.net/npm/@xras/ui@0.45.1/dist";
+	const host = document.getElementById("resource_catalog_app");
+	resourceCatalog({
+		target: shadowTarget(host, {
+			baseUrl: XRAS_UI,
+			extraStylesheets: ["https://cdn.jsdelivr.net/gh/TACC/Core-CMS-Custom@feat/nairr-xras-ui-catalog-prototype/nairr_assets/css/xras-snippet-shadow-dom.css"],
+		}),
+		apiUrl: "https://submit-nairr.xras.org/resources.json",
+		allowedCategories: ["AI Capabilities", "Resource Category", "Resource Type", "Resource Status"],
+		// Legacy allowed_features: NAIRR Pilot in NAIRR Pilot Opportunity (resources.json 2025-12-15)
+		excludedResources: [
+			"CloudBank Classroom",
+			"Lexset Seahaven",
+			"NAIRR27 Submission",
+			"NCSA Delta CPU",
+			"NIH Cloud Lab",
+			"NSDS Secure Compute Environment",
+			"OpenMined Deep Partnerships",
+			"Prototype National Research Platform (PNRP) Classroom",
+			"Purdue Anvil Notebook",
+			"TACC Horizon (VeraVera CPU, GraceBlackwell GPU)",
+			"Vocareum AI Notebook",
+		],
 	});
-
-	overrideXrasShadowStylesheet();
 </script>
