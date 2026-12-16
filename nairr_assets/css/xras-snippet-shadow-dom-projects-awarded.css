@@ -28,6 +28,9 @@ input:is([type="checkbox"], [type="radio"]) {
 }
 
 /* XRAS: NAIRR */
+/* NAIRR layout and XRAS-specific integration tweaks for the shadow-DOM embed.
+   Reusable Bootstrap compatibility belongs in Core-Styles via Core-CMS. */
+
 .accordion-button {
   font-size: var(--bs-body-font-size);
 }
@@ -37,4 +40,49 @@ input:is([type="checkbox"], [type="radio"]) {
    `.bg-primary` rule is `!important`, so this override must match it. */
 .card-header.bg-primary {
   background-color: var(--global-color-accent--normal) !important;
+}
+
+/* Filter buttons: `.mt-2` (Bootstrap `!important`) is on their wrapper.
+   Fragile: matches the wrapper by its exact Submit / Reset buttons. */
+/* Same cascade layer as Bootstrap's `!important` utility, so specificity decides. */
+@layer foundation {
+  div.mt-2:has(> button.btn-primary + button.btn-secondary) {
+    margin-top: 0 !important;
+  }
+}
+div.mt-2 > button.btn-primary + button.btn-secondary,
+div.mt-2 > button.btn-primary:has(+ button.btn-secondary) {
+  margin-top: 0.5rem;
+}
+
+/* XRAS injects a fixed 50px width; allow wider content, including Safari's ellipsis. */
+.pagination .page-link {
+  width: unset;
+  min-width: 50px;
+}
+
+/* XRAS sets inline heights on the select and arrow icons. */
+.pagination > .page-item > select.page-link {
+  height: auto !important;
+}
+.pagination svg {
+  height: 1em !important;
+}
+
+/* Tooltip label: look like `abbr[title]` */
+.tooltip-underline {
+  text-decoration: underline dotted;
+}
+
+/* Filter sidebar: all fields, including the Field of Science list, share one width. */
+.col-sm-3 :is(.fos-select-list, .rbt, select.form-control, input.form-control) {
+  width: stretch;
+}
+
+/* To center offset "Loading ..." text */
+@media (min-width: 576px) {
+  .col-sm-9:has(#projectListRow .loadingDiv) {
+    flex: 0 0 50%;
+    max-width: 50%;
+  }
 }
