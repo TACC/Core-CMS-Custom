@@ -9,8 +9,6 @@
 @import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@ai/xras-projects-browser-style-ba2a2a/dist/components/c-button--cms.css');
 @import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@ai/xras-projects-browser-style-ba2a2a/dist/elements/form.css');
 @import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@ai/xras-projects-browser-style-ba2a2a/dist/elements/links.css');
-@import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@ai/xras-projects-browser-style-ba2a2a/dist/elements/table.css');
-@import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@ai/xras-projects-browser-style-ba2a2a/dist/elements/table.cms.css');
 
 /* To undo Core-Styles form.css wild changes to checkboxes
    (and radios if the future brings them) */
