@@ -1,0 +1,40 @@
+/* XRAS: TACC */
+/* TODO: swap for an `@v2`-style tagged release once TACC/Core-Styles#776 merges — SEE PR #660/#662 history */
+@import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@ai/xras-projects-browser-style-ba2a2a/dist/components/bootstrap.pagination--cms.css');
+@import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@ai/xras-projects-browser-style-ba2a2a/dist/components/bootstrap.form.css');
+@import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@ai/xras-projects-browser-style-ba2a2a/dist/components/c-button.css');
+@import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@ai/xras-projects-browser-style-ba2a2a/dist/components/c-button--cms.css');
+@import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@ai/xras-projects-browser-style-ba2a2a/dist/elements/form.css');
+@import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@ai/xras-projects-browser-style-ba2a2a/dist/elements/links.css');
+@import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@ai/xras-projects-browser-style-ba2a2a/dist/elements/table.css');
+@import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@ai/xras-projects-browser-style-ba2a2a/dist/elements/table.cms.css');
+
+/* To undo Core-Styles form.css wild changes to checkboxes
+   (and radios if the future brings them) */
+input:is([type="checkbox"], [type="radio"]) {
+  padding: unset;
+  height: 1em;
+}
+
+/* To position checkboxes same distance left of .fos-select-list
+   as the first checkbox is from top of .fos-select-list */
+.form-check .form-check-input {
+  margin-left: -1.25em;
+}
+
+/* So all form controls have the same apparent width */
+.form-control {
+  width: stretch;
+}
+
+/* XRAS: NAIRR */
+.accordion-button {
+  font-size: var(--bs-body-font-size);
+}
+
+/* Widget hardcodes Bootstrap's `.bg-primary` utility on project-card headers;
+   no Core-Styles component patches that utility class, and Bootstrap's own
+   `.bg-primary` rule is `!important`, so this override must match it. */
+.card-header.bg-primary {
+  background-color: var(--global-color-accent--normal) !important;
+}
