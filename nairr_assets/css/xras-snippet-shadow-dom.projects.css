@@ -57,16 +57,20 @@ div.mt-2 > button.btn-primary:has(+ button.btn-secondary) {
 
 /* So Safari does not wrap ellipsis */
 /* FAQ: XRAS injects a fixed 50px width; only Safari wraps text cuz of that */
-.pagination .page-link {
+.page-link {
   width: unset;
   min-width: 50px;
 }
 
 /* So height of select field and previous / next arrows match page # links */
-.pagination > .page-item > select.page-link {
+/* So height matches other page items */
+.page-item:has(select.page-link) {
+  display: flex
+}
+.page-item select.page-link {
   height: auto !important;
 }
-.pagination svg {
+.page-item svg {
   height: 1em !important;
 }
 
