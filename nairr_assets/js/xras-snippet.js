@@ -9,17 +9,17 @@ const NAIRR_XRAS_PROJECTS_BROWSER_CDN =
 
 // To inject NAIRR override CSS into @xras/resource-catalog renderCatalog shadow roots.
 // TODO: @xras/ui `shadowTarget` extraStylesheets (data/API may change) — SEE PR #661
-export function overrideXrasShadowStylesheet() {
+export function overrideXrasShadowStylesheetForResources() {
   const host = document.getElementById("resource_catalog_app");
-  return overrideShadowStylesheet(host, `${NAIRR_XRAS_CDN}/css/xras-snippet.css`, {
+  return overrideShadowStylesheet(host, `${NAIRR_XRAS_CDN}/css/xras-snippet-shadow-dom.resources.css`, {
     waitForShadowSelector: "style",
   });
 }
 
 // To inject NAIRR override CSS into @xras/projects-browser renderBrowser shadow roots.
-export function overrideXrasProjectsBrowserShadowStylesheet() {
+export function overrideXrasShadowStylesheetForProjects() {
   const host = document.getElementById("projects_browser_app");
-  return overrideShadowStylesheet(host, `${NAIRR_XRAS_PROJECTS_BROWSER_CDN}/css/xras-snippet-projects-awarded.css`, {
+  return overrideShadowStylesheet(host, `${NAIRR_XRAS_PROJECTS_BROWSER_CDN}/css/xras-snippet-shadow-dom.projects.css`, {
     waitForShadowSelector: "style",
   });
 }

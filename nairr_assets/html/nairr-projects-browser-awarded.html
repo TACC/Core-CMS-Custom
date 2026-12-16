@@ -1,12 +1,12 @@
 <div id="projects_browser_app" class="xras-snippet">&nbsp;</div>
 <script type="module">
 	import {renderBrowser} from "https://esm.sh/@xras/projects-browser";
-	import {overrideXrasProjectsBrowserShadowStylesheet} from "https://cdn.jsdelivr.net/gh/TACC/Core-CMS-Custom@cursor/fix-nairr-projects-browser-disable-bootstrap-e12b/nairr_assets/js/xras-snippet.js";
+	import {overrideXrasShadowStylesheetForProjects} from "https://cdn.jsdelivr.net/gh/TACC/Core-CMS-Custom@cursor/fix-nairr-projects-browser-disable-bootstrap-e12b/nairr_assets/js/xras-snippet.js";
 
 	renderBrowser({
 		api_url: "https://submit-nairr.xras.org/current-projects.json",
 		disable_bootstrap: false,
 	});
 
-	overrideXrasProjectsBrowserShadowStylesheet();
+	overrideXrasShadowStylesheetForProjects();
 </script>
