@@ -1,4 +1,5 @@
 /* XRAS: TACC */
+
 /* TODO: swap for an `@v2`-style tagged release once TACC/Core-Styles#776 and TACC/Core-CMS#1309 land — SEE PR #660/#662 history */
 @import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@ai/xras-projects-browser-style-ba2a2a/dist/bootstrap5/variables.css');
 
@@ -7,7 +8,10 @@
   background-color: inherit; /* to avoid white snippets on muted sections */
 }
 
+
+
 /* XRAS: NAIRR */
+
 .xras-snippet {
   --bs-body-bg-rgb: var(--nairr-white-rgb);
 
