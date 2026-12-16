@@ -1,29 +1,21 @@
 /* XRAS: TACC */
+
+@import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@v2/dist/bootstrap5/variables.css');
+
 .xras-snippet {
   letter-spacing: .025rem;
   background-color: inherit; /* to avoid white snippets on muted sections */
-
-  --bs-body-font-family: var(--global-font-family--sans);
-  --bs-body-font-size: var(--global-font-size--medium);
-  --bs-body-line-height: 1.6;
-
-  --bs-body-color: var(--global-color-primary--xx-dark);
-  --bs-emphasis-color: var(--global-color-primary--xx-dark);
-  --bs-link-color: var(--global-color-accent--light);
-
-  --bs-primary-text-emphasis: var(--global-color-primary--xx-dark);
-  --bs-primary-bg-subtle: var(--global-color-primary--x-light);
-
-  --bs-body-bg: var(--global-color-primary--xx-light);
-  --bs-link-color: var(--nairr-light-blue);
-
-  --bs-border-radius: 0;
 }
 
+
+
 /* XRAS: NAIRR */
+
 .xras-snippet {
   --bs-body-bg-rgb: var(--nairr-white-rgb);
+  --bs-primary-rgb: 36, 94, 128;
 
+  --bs-link-color: var(--nairr-light-blue);
   --bs-link-color-rgb: 19, 126, 175;
   --bs-link-hover-color-rgb: 29, 51, 65;
 }

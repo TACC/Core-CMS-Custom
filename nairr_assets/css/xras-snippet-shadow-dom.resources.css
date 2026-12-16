@@ -1,0 +1,9 @@
+/* XRAS: TACC */
+
+@import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@v2/dist/bootstrap5/variables.css');
+@import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@v2/dist/components/bootstrap.accordion.css');
+@import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@v2/dist/elements/links.css');
+
+.accordion-button {
+  font-size: var(--bs-body-font-size);
+}

@@ -1,0 +1,92 @@
+/* XRAS: TACC */
+
+@import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@v2/dist/bootstrap5/variables.css');
+@import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@v2/dist/components/bootstrap.pagination--xras.css');
+@import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@v2/dist/components/bootstrap.accordion.css');
+@import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@v2/dist/components/bootstrap.form.css');
+@import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@v2/dist/components/c-button.css');
+@import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@v2/dist/components/c-button--cms.css');
+@import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@v2/dist/elements/form.css');
+@import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@v2/dist/elements/headings.css');
+@import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@v2/dist/elements/headings--cms.css');
+
+.fos-select-list {
+  background-color: var(--bs-body-bg);
+
+  & label { font-weight: unset; } /* to undo Core-Styles form.css */
+}
+
+/* To undo Core-Styles form.css wild changes to checkboxes
+   (and radios if the future brings them) */
+input:is([type="checkbox"], [type="radio"]) {
+  padding: unset;
+  height: 1em;
+}
+
+/* To position checkboxes same distance left of .fos-select-list
+   as the first checkbox is from top of .fos-select-list */
+.form-check .form-check-input {
+  margin-left: -1.25em;
+}
+
+/* So all form controls have the same apparent width */
+.form-control {
+  width: stretch;
+}
+
+/* XRAS: NAIRR */
+/* NOTE: Any reusable Bootstrap compatibility belongs in Core-Styles */
+
+.accordion-button {
+  font-size: var(--bs-body-font-size);
+}
+
+/* To move margin from button wrapper to buttons */
+/* WARNING: This selector is fragile; matches two exact Submit / Reset buttons */
+/* FAQ: @foundation cuz so the `!important` overwrites Bootstrap's */
+@layer foundation {
+  div.mt-2:has(> button.btn-primary + button.btn-secondary) {
+    margin-top: 0 !important;
+  }
+}
+div.mt-2 > button.btn-primary + button.btn-secondary,
+div.mt-2 > button.btn-primary:has(+ button.btn-secondary) {
+  margin-top: 0.5rem;
+}
+
+/* So Safari does not wrap ellipsis */
+/* FAQ: XRAS injects a fixed 50px width; only Safari wraps text cuz of that */
+.page-link {
+  width: unset;
+  min-width: 50px;
+}
+
+/* So height of select field and previous / next arrows match page # links */
+/* So height matches other page items */
+.page-item:has(select.page-link) {
+  display: flex
+}
+.page-item select.page-link {
+  height: auto !important;
+}
+.page-item svg {
+  height: 1em !important;
+}
+
+/* To make tooltip label look like `abbr[title]` in TACC/Core */
+.tooltip-underline {
+  text-decoration: underline dotted;
+}
+
+/* So all fields of "Filter" sidebar share same width */
+.col-sm-3 :is(.fos-select-list, .rbt, select.form-control, input.form-control) {
+  width: stretch;
+}
+
+/* To center the otherwise offset "Loading ..." text */
+@media (min-width: 576px) {
+  .col-sm-9:has(#projectListRow .loadingDiv) {
+    flex: 0 0 50%;
+    max-width: 50%;
+  }
+}
