@@ -1,7 +1,7 @@
 /* XRAS: TACC */
 
-/* TODO: swap for an `@v2`-style tagged release once TACC/Core-Styles#776 and TACC/Core-CMS#1309 land — SEE PR #660/#662 history */
-@import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@ai/xras-projects-browser-style-ba2a2a/dist/bootstrap5/variables.css');
+/* pinned @v2.60.0 after TACC/Core-Styles#776 */
+@import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@v2.60.0/dist/bootstrap5/variables.css');
 
 .xras-snippet {
   letter-spacing: .025rem;

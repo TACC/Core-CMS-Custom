@@ -1,15 +1,15 @@
 /* XRAS: TACC */
 
-/* TODO: swap for an `@v2`-style tagged release once TACC/Core-Styles#776 and TACC/Core-CMS#1309 land — SEE PR #660/#662 history */
-@import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@ai/xras-projects-browser-style-ba2a2a/dist/bootstrap5/variables.css');
-@import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@ai/xras-projects-browser-style-ba2a2a/dist/components/bootstrap.pagination--xras.css');
-@import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@ai/xras-projects-browser-style-ba2a2a/dist/components/bootstrap.accordion.css');
-@import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@ai/xras-projects-browser-style-ba2a2a/dist/components/bootstrap.form.css');
-@import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@ai/xras-projects-browser-style-ba2a2a/dist/components/c-button.css');
-@import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@ai/xras-projects-browser-style-ba2a2a/dist/components/c-button--cms.css');
-@import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@ai/xras-projects-browser-style-ba2a2a/dist/elements/form.css');
-@import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@ai/xras-projects-browser-style-ba2a2a/dist/elements/headings.css');
-@import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@ai/xras-projects-browser-style-ba2a2a/dist/elements/headings--cms.css');
+/* pinned @v2.60.0 after TACC/Core-Styles#776 */
+@import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@v2.60.0/dist/bootstrap5/variables.css');
+@import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@v2.60.0/dist/components/bootstrap.pagination--xras.css');
+@import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@v2.60.0/dist/components/bootstrap.accordion.css');
+@import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@v2.60.0/dist/components/bootstrap.form.css');
+@import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@v2.60.0/dist/components/c-button.css');
+@import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@v2.60.0/dist/components/c-button--cms.css');
+@import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@v2.60.0/dist/elements/form.css');
+@import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@v2.60.0/dist/elements/headings.css');
+@import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@v2.60.0/dist/elements/headings--cms.css');
 
 .fos-select-list {
   background-color: var(--bs-body-bg);
