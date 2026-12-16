@@ -18,6 +18,14 @@
   --bs-link-color: var(--nairr-light-blue);
 
   --bs-border-radius: 0;
+
+  --bs-accordion-color: var(--global-color-primary--xx-dark);
+  --bs-accordion-bg: var(--global-color-primary--xx-light);
+  --bs-accordion-border-color: var(--global-color-primary--light);
+  --bs-accordion-btn-color: var(--global-color-primary--xx-dark);
+  --bs-accordion-active-color: var(--global-color-accent--xx-dark);
+  --bs-accordion-active-bg: var(--global-color-accent--xx-light);
+  --bs-accordion-btn-focus-box-shadow: 0 0 0 0.25rem color-mix(in srgb, var(--global-color-accent--normal) 25%, transparent);
 }
 
 /* XRAS: NAIRR */
