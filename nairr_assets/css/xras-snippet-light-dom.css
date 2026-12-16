@@ -1,6 +1,5 @@
 /* XRAS: TACC */
 
-/* pinned to Core-Styles @v2 (jsDelivr major) after TACC/Core-Styles#776 */
 @import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@v2/dist/bootstrap5/variables.css');
 
 .xras-snippet {
