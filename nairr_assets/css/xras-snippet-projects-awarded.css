@@ -1,4 +1,5 @@
 /* XRAS: TACC */
+
 /* TODO: swap for an `@v2`-style tagged release once TACC/Core-Styles#776 and TACC/Core-CMS#1309 land — SEE PR #660/#662 history */
 @import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@ai/xras-projects-browser-style-ba2a2a/dist/bootstrap5/variables.css');
 @import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@ai/xras-projects-browser-style-ba2a2a/dist/components/bootstrap.pagination--cms.css');
@@ -30,23 +31,15 @@ input:is([type="checkbox"], [type="radio"]) {
 }
 
 /* XRAS: NAIRR */
-/* NAIRR layout and XRAS-specific integration tweaks for the shadow-DOM embed.
-   Reusable Bootstrap compatibility belongs in Core-Styles via Core-CMS. */
+/* NOTE: Any reusable Bootstrap compatibility belongs in Core-Styles */
 
 .accordion-button {
   font-size: var(--bs-body-font-size);
 }
 
-/* Widget hardcodes Bootstrap's `.bg-primary` utility on project-card headers;
-   no Core-Styles component patches that utility class, and Bootstrap's own
-   `.bg-primary` rule is `!important`, so this override must match it. */
-.card-header.bg-primary {
-  background-color: var(--global-color-accent--normal) !important;
-}
-
-/* Filter buttons: `.mt-2` (Bootstrap `!important`) is on their wrapper.
-   Fragile: matches the wrapper by its exact Submit / Reset buttons. */
-/* Same cascade layer as Bootstrap's `!important` utility, so specificity decides. */
+/* To move margin from button wrapper to buttons */
+/* WARNING: This selector is fragile; matches two exact Submit / Reset buttons */
+/* FAQ: @foundation cuz so the `!important` overwrites Bootstrap's */
 @layer foundation {
   div.mt-2:has(> button.btn-primary + button.btn-secondary) {
     margin-top: 0 !important;
@@ -57,13 +50,14 @@ div.mt-2 > button.btn-primary:has(+ button.btn-secondary) {
   margin-top: 0.5rem;
 }
 
-/* XRAS injects a fixed 50px width; allow wider content, including Safari's ellipsis. */
+/* So Safari does not wrap ellipsis */
+/* FAQ: XRAS injects a fixed 50px width; only Safari wraps text cuz of that */
 .pagination .page-link {
   width: unset;
   min-width: 50px;
 }
 
-/* XRAS sets inline heights on the select and arrow icons. */
+/* So height of select field and previous / next arrows match page # links */
 .pagination > .page-item > select.page-link {
   height: auto !important;
 }
@@ -71,17 +65,17 @@ div.mt-2 > button.btn-primary:has(+ button.btn-secondary) {
   height: 1em !important;
 }
 
-/* Tooltip label: look like `abbr[title]` */
+/* To make tooltip label look like `abbr[title]` in TACC/Core */
 .tooltip-underline {
   text-decoration: underline dotted;
 }
 
-/* Filter sidebar: all fields, including the Field of Science list, share one width. */
+/* So all fields of "Filter" sidebar share same width */
 .col-sm-3 :is(.fos-select-list, .rbt, select.form-control, input.form-control) {
   width: stretch;
 }
 
-/* To center offset "Loading ..." text */
+/* To center the otherwise offset "Loading ..." text */
 @media (min-width: 576px) {
   .col-sm-9:has(#projectListRow .loadingDiv) {
     flex: 0 0 50%;

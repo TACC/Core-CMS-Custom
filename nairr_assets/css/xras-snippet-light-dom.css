@@ -14,6 +14,7 @@
 
 .xras-snippet {
   --bs-body-bg-rgb: var(--nairr-white-rgb);
+  --bs-primary-rgb: 36, 94, 128;
 
   --bs-link-color: var(--nairr-light-blue);
   --bs-link-color-rgb: 19, 126, 175;
