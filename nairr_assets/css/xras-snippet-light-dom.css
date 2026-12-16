@@ -1,37 +1,17 @@
 /* XRAS: TACC */
+/* TODO: swap for an `@v2`-style tagged release once TACC/Core-Styles#776 and TACC/Core-CMS#1309 land — SEE PR #660/#662 history */
+@import url('https://cdn.jsdelivr.net/gh/TACC/Core-Styles@ai/xras-projects-browser-style-ba2a2a/dist/bootstrap5/variables.css');
+
 .xras-snippet {
   letter-spacing: .025rem;
   background-color: inherit; /* to avoid white snippets on muted sections */
-
-  --bs-body-font-family: var(--global-font-family--sans);
-  --bs-body-font-size: var(--global-font-size--medium);
-  --bs-body-line-height: 1.6;
-
-  --bs-body-color: var(--global-color-primary--xx-dark);
-  --bs-emphasis-color: var(--global-color-primary--xx-dark);
-  --bs-link-color: var(--global-color-accent--light);
-
-  --bs-primary-text-emphasis: var(--global-color-primary--xx-dark);
-  --bs-primary-bg-subtle: var(--global-color-primary--x-light);
-
-  --bs-body-bg: var(--global-color-primary--xx-light);
-  --bs-link-color: var(--nairr-light-blue);
-
-  --bs-border-radius: 0;
-
-  --bs-accordion-color: var(--global-color-primary--xx-dark);
-  --bs-accordion-bg: var(--global-color-primary--xx-light);
-  --bs-accordion-border-color: var(--global-color-primary--light);
-  --bs-accordion-btn-color: var(--global-color-primary--xx-dark);
-  --bs-accordion-active-color: var(--global-color-accent--xx-dark);
-  --bs-accordion-active-bg: var(--global-color-accent--xx-light);
-  --bs-accordion-btn-focus-box-shadow: 0 0 0 0.25rem color-mix(in srgb, var(--global-color-accent--normal) 25%, transparent);
 }
 
 /* XRAS: NAIRR */
 .xras-snippet {
   --bs-body-bg-rgb: var(--nairr-white-rgb);
 
+  --bs-link-color: var(--nairr-light-blue);
   --bs-link-color-rgb: 19, 126, 175;
   --bs-link-hover-color-rgb: 29, 51, 65;
 }
